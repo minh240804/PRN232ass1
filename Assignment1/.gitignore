@@ -1,0 +1,89 @@
+# Visual Studio / .NET
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+bin/
+obj/
+Debug/
+Release/
+*/bin/
+*/obj/
+
+# Rider
+.idea/
+*.sublime-workspace
+
+# VS Code
+.vscode/
+
+# NuGet
+*.nupkg
+# The packages folder can be ignored because of PackageReference
+packages/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Publish outputs
+publish/
+*.publishsettings
+*.pubxml
+*.azurePubxml
+
+# Entity Framework / local DB
+*.mdf
+*.ldf
+*.sqlite
+*.db
+*.db-journal
+
+# User-specific files
+*.log
+*.vsix
+*.cache
+*.bak
+*.orig
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+coverage/
+
+# Resharper
+_ReSharper*/
+*.DotSettings.user
+
+# DotNet Tools
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# JetBrains Rider caches
+.idea/
+*.sln.iml
+
+# Node / front-end
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Secrets
+*.env
+secrets.json
+*.usersecrets
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# JetBrains Rider and others
+*.iml
+
+# Optional: lock files
+packages.lock.json
